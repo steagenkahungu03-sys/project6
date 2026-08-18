@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Congratulations Terry 🎓❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Georgia", serif;
+      background: #fffaf5;
+      color: #3b2630;
+      overflow-x: hidden;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top left, #f4d9c8 0%, transparent 30%),
+        radial-gradient(circle at bottom right, #ead4b5 0%, transparent 30%),
+        #fffaf5;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .small-text {
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      font-size: 14px;
+      color: #9a6878;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 9vw, 7rem);
+      line-height: 0.95;
+      color: #6f3047;
+      margin-bottom: 25px;
+    }
+
+    .graduate {
+      font-family: "Brush Script MT", cursive;
+      font-size: clamp(2rem, 6vw, 4rem);
+      color: #c49a52;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      line-height: 1.7;
+      max-width: 600px;
+      margin: auto;
+      color: #634b53;
+    }
+
+    .scroll {
+      margin-top: 45px;
+      font-size: 13px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #9a6878;
+    }
+
+    /* FLOATING DECORATIONS */
+    .star {
+      position: absolute;
+      color: #c49a52;
+      font-size: 25px;
+      animation: float 4s ease-in-out infinite;
+      opacity: 0.7;
+    }
+
+    .star:nth-child(1) {
+      top: 15%;
+      left: 10%;
+    }
+
+    .star:nth-child(2) {
+      top: 25%;
+      right: 12%;
+      animation-delay: 1s;
+    }
+
+    .star:nth-child(3) {
+      bottom: 15%;
+      left: 18%;
+      animation-delay: 2s;
+    }
+
+    .star:nth-child(4) {
+      bottom: 20%;
+      right: 18%;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-15px) rotate(10deg);
+      }
+    }
+
+    /* MESSAGE */
+    .message-section {
+      padding: 90px 20px;
+      text-align: center;
+      background: #6f3047;
+      color: white;
+    }
+
+    .message-section h2 {
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      margin-bottom: 30px;
+      color: #f4d9a6;
+    }
+
+    .message-card {
+      max-width: 750px;
+      margin: auto;
+      padding: 40px;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 25px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .message-card p {
+      font-size: 20px;
+      line-height: 1.9;
+    }
+
+    .heart {
+      font-size: 30px;
+      margin-top: 25px;
+    }
+
+    /* GALLERY */
+    .gallery-section {
+      padding: 90px 20px;
+      text-align: center;
+    }
+
+    .gallery-section h2 {
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      color: #6f3047;
+      margin-bottom: 10px;
+    }
+
+    .gallery-subtitle {
+      color: #927681;
+      margin-bottom: 45px;
+      font-size: 16px;
+    }
+
+    .gallery {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .photo {
+      height: 400px;
+      overflow: hidden;
+      border-radius: 22px;
+      box-shadow: 0 15px 35px rgba(70, 30, 45, 0.15);
+      background: #eadfe0;
+      position: relative;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s ease;
+    }
+
+    .photo:hover img {
+      transform: scale(1.06);
+    }
+
+    /* FINAL SECTION */
+    .final {
+      padding: 100px 20px;
+      text-align: center;
+      background:
+        linear-gradient(rgba(111,48,71,0.95), rgba(111,48,71,0.95)),
+        url("terry1.jpg") center/cover;
+      color: white;
+    }
+
+    .final h2 {
+      font-size: clamp(3rem, 8vw, 5rem);
+      color: #f4d9a6;
+      margin-bottom: 20px;
+    }
+
+    .final p {
+      font-size: 20px;
+      margin-bottom: 35px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 14px 28px;
+      border: 1px solid #f4d9a6;
+      border-radius: 50px;
+      color: #f4d9a6;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #45202d;
+      color: #d9bfc7;
+      font-size: 13px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 650px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .photo {
+        height: 450px;
+      }
+
+      .message-card {
+        padding: 28px 20px;
+      }
+
+      .message-card p {
+        font-size: 17px;
+      }
+
+      .star {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="star">✦</div>
+    <div class="star">✧</div>
+    <div class="star">✦</div>
+    <div class="star">✧</div>
+
+    <div class="hero-content">
+
+      <div class="small-text">
+        A little something for you
+      </div>
+
+      <div class="graduate">
+        Congratulations, Graduate 🎓
+      </div>
+
+      <h1>Terry</h1>
+
+      <p>
+        You worked for it, you earned it, and now it's time to celebrate it.
+        Here's to the beginning of an amazing new chapter. ✨
+      </p>
+
+      <div class="scroll">
+        ↓ Keep scrolling ↓
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- MESSAGE -->
+  <section class="message-section">
+
+    <h2>A Message For You ❤️</h2>
+
+    <div class="message-card">
+
+      <p>
+        Congratulations Terry! 🥳❤️
+        <br><br>
+
+        You done did it! 🫶🏾🥹
+        You're a superstar, and I'm genuinely proud of you.
+        Continue shining 🌟 and may you receive everything good
+        because you truly deserve it. ❤️
+      </p>
+
+      <div class="heart">
+        🎓 ✨ ❤️
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- GALLERY -->
+  <section class="gallery-section">
+
+    <h2>The Graduate 📸</h2>
+
+    <p class="gallery-subtitle">
+      Four moments. One incredible achievement.
+    </p>
+
+    <div class="gallery">
+
+      <div class="photo">
+        <img src="terry1.jpg" alt="Terry graduation photo 1">
+      </div>
+
+      <div class="photo">
+        <img src="terry2.jpg" alt="Terry graduation photo 2">
+      </div>
+
+      <div class="photo">
+        <img src="terry3.jpg" alt="Terry graduation photo 3">
+      </div>
+
+      <div class="photo">
+        <img src="terry4.jpg" alt="Terry graduation photo 4">
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FINAL -->
+  <section class="final">
+
+    <h2>You Did It! 🎓</h2>
+
+    <p>
+      This is only the beginning, Terry.
+      <br>
+      Keep dreaming. Keep growing. Keep shining.
+    </p>
+
+    <div class="badge">
+      Class of 2026 ✨
+    </div>
+
+  </section>
+
+
+  <footer>
+    Made with ❤️ for Terry
+  </footer>
+
+
+  <script>
+    // Tiny graduation sparkle effect
+    document.addEventListener("click", function(e) {
+
+      const sparkle = document.createElement("div");
+
+      sparkle.innerHTML = "✦";
+      sparkle.style.position = "fixed";
+      sparkle.style.left = e.clientX + "px";
+      sparkle.style.top = e.clientY + "px";
+      sparkle.style.color = "#c49a52";
+      sparkle.style.fontSize = "22px";
+      sparkle.style.pointerEvents = "none";
+      sparkle.style.zIndex = "9999";
+      sparkle.style.transition = "all 0.8s ease";
+
+      document.body.appendChild(sparkle);
+
+      setTimeout(() => {
+        sparkle.style.transform = "translateY(-40px) scale(0)";
+        sparkle.style.opacity = "0";
+      }, 50);
+
+      setTimeout(() => {
+        sparkle.remove();
+      }, 900);
+
+    });
+  </script>
+
+</body>
+</html>
